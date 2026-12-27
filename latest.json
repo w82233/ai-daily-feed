@@ -1,6 +1,40 @@
 [
- {"title":"六款 AI 做同一份表格，怎么判断谁更靠谱？","summary":"实测回顾 · 看表格、检索和 PPT 任务，比较耗时、费用和结果准确度。","source":"哔哩哔哩 · Zhan丨","url":"https://www.bilibili.com/video/BV11fJX6GEcL/","video":"https://www.bilibili.com/video/BV11fJX6GEcL/","time":1792141200000},
- {"title":"把一学期的笔记变成考前自测题","summary":"官方演示回顾 · 看 Gemini Notebook 如何用课程资料生成测验，再针对错题复习。英文视频，约 31 MB。","source":"Google · Gemini Notebook","url":"https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook/","video":"https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Learning_with_Lisa_3_Gemini_Notebook_Tips-mp4.mp4","time":1792166400000},
- {"title":"AI 自动化在哪一步出错了？","summary":"量子位介绍了 openJiuwen 如何从执行记录排查错误。自己搭流程时，也可以逐步记录输入与输出，找到第一次偏离预期的地方。","source":"量子位","url":"https://www.qbitai.com/2026/12/519664.html","time":1798266711000}
+  {
+    "title": "AI 办公横评，哪款更适合你的任务？",
+    "summary": "实测回顾 · Zhan丨比较六款工具的成本、耗时和准确度。极果 AI 评测室从八个维度比较国产办公智能体。两组测试任务不同，适合对照看。",
+    "source": "Zhan丨、极果AI评测室",
+    "url": "https://www.bilibili.com/video/BV11fJX6GEcL/",
+    "video": "https://www.bilibili.com/video/BV11fJX6GEcL/",
+    "time": 1792141200000,
+    "issue": "2026-12-27",
+    "links": [
+      {
+        "url": "https://www.bilibili.com/video/BV11fJX6GEcL/",
+        "name": "Zhan丨",
+        "kind": "视频"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV19Ptb6gEpH/",
+        "name": "极果AI评测室",
+        "kind": "视频"
+      }
+    ]
+  },
+  {
+    "title": "把一学期的笔记变成考前自测题",
+    "summary": "官方演示回顾 · 看 Gemini Notebook 如何用课程资料生成测验，再针对错题复习。英文视频，约 31 MB。",
+    "source": "Google · Gemini Notebook",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook/",
+    "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Learning_with_Lisa_3_Gemini_Notebook_Tips-mp4.mp4",
+    "time": 1792166400000,
+    "issue": "2026-12-27"
+  },
+  {
+    "title": "AI 自动化在哪一步出错了？",
+    "summary": "量子位介绍了 openJiuwen 如何从执行记录排查错误。自己搭流程时，也可以逐步记录输入与输出，找到第一次偏离预期的地方。",
+    "source": "量子位",
+    "url": "https://www.qbitai.com/2026/12/519664.html",
+    "time": 1798266711000,
+    "issue": "2026-12-27"
+  }
 ]
-
