@@ -1,5 +1,6 @@
 [
- {"title":"视频｜用参考图做一条竖屏产品短片","summary":"实操回顾 · Veo 3.1 支持用参考图生成竖屏视频。在有权限的 Flow 账户中，选择 Ingredients to Video，加入自己拍的杯子和桌面参考图，设为 9:16。试试「镜头缓慢推近，杯子静止，窗帘的影子从左向右移动」。先检查杯柄和图案是否变形，再尝试复杂运镜。","source":"Google · Veo","url":"https://blog.google/innovation-and-ai/technology/ai/veo-3-1-ingredients-to-video/","time":1768262400000},
- {"title":"图片｜把同一张封面改成两种语言","summary":"实操回顾 · Nano Banana 2 支持翻译图中文字。在提供该模型的 Gemini 中上传自制封面，要求「仅将英文标题换成简体中文，保持字号层级、背景和人物位置，品牌名原样保留」。对照原图检查小字、数字和边缘裁切。两个工具的可用性和额度以账户页面为准。","source":"Google · Nano Banana","url":"https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/","time":1772064000000},
- {"title":"自动化｜让智能体出错后更容易排查","summary":"量子位介绍了 openJiuwen 利用执行记录定位错误的思路。搭建出图流程时，可以把提示词、模型返回结果和保存路径分开记录。遇到空白图，先检查模型是否返回了有效图片，再查下载和保存步骤。","source":"量子位","url":"https://www.qbitai.com/2026/12/519664.html","time":1798266711000}
+ {"title":"六款 AI 做同一份表格，怎么判断谁更靠谱？","summary":"实测回顾 · 看表格、检索和 PPT 任务，比较耗时、费用和结果准确度。","source":"哔哩哔哩 · Zhan丨","url":"https://www.bilibili.com/video/BV11fJX6GEcL/","video":"https://www.bilibili.com/video/BV11fJX6GEcL/","time":1792141200000},
+ {"title":"把一学期的笔记变成考前自测题","summary":"官方演示回顾 · 看 Gemini Notebook 如何用课程资料生成测验，再针对错题复习。英文视频，约 31 MB。","source":"Google · Gemini Notebook","url":"https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook/","video":"https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Learning_with_Lisa_3_Gemini_Notebook_Tips-mp4.mp4","time":1792166400000},
+ {"title":"AI 自动化在哪一步出错了？","summary":"量子位介绍了 openJiuwen 如何从执行记录排查错误。自己搭流程时，也可以逐步记录输入与输出，找到第一次偏离预期的地方。","source":"量子位","url":"https://www.qbitai.com/2026/12/519664.html","time":1798266711000}
 ]
+
